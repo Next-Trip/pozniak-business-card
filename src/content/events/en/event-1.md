@@ -1,5 +1,5 @@
 ---
-position: 1
+position: 4
 title: "Vocal Seminar “In the Source of the Voice: Into the Forest”"
 date: 2026-10-03T08:00:00.000+02:00
 button_text: Learn more

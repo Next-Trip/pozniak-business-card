@@ -1,5 +1,5 @@
 ---
-position: 1
+position: 4
 title: "Hudební seminář V jednotě hlasu: K lesu"
 date: 2026-10-03T08:00:00.000+02:00
 button_text: Zjistit více
